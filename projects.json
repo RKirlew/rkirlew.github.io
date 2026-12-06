@@ -1,4 +1,31 @@
 [
+
+  {
+  "name": "First Round – AI Interview Simulator",
+  "url": "https://usefirstround.com",
+  "github": "https://github.com/RKirlew/First-Round",
+  "image": "Screenshot 2026-03-07 162734.png",
+  "description": "First Round is an AI-powered interview simulator that allows users to practice real interview scenarios with voice interactions. The platform records responses in the browser, transcribes audio in real time, and generates AI-driven feedback to help candidates improve their answers. Built a full-stack architecture with real-time voice workflows, structured feedback analysis, and a responsive dashboard for reviewing interview sessions.",
+  "stack": ["React","TailwindCSS","Typescript", "Next.js", "Node.js", "Firebase", "OpenAI"]
+},
+
+  {
+  "name": "Glamure – Salon Booking & Scheduling Platform",
+  "url": "https://glamure.vercel.app/",
+  "github": "https://github.com/RKirlew/Glamure",
+  "image": "Screenshot 2025-07-04 112950.png",
+  "description": "Glamure is an online scheduling platform designed for salons and beauty professionals to manage appointments and client bookings. Customers can browse services and reserve time slots through a responsive booking interface, while salon owners manage staff availability, services, and upcoming appointments through a centralized dashboard. Implemented a full-stack booking system with dynamic time-slot generation and real-time schedule updates to prevent double bookings.",
+  "stack": ["React", "TailwindCSS", "Typescript", "Next.js", "Node.js", "Firebase", "Vercel"]
+},
+
+  {
+  "name": "Happen – Embedded Customer Feedback Platform",
+  "url": "https://happen-zeta.vercel.app/",
+  "github": "https://github.com/RKirlew/Happen",
+  "image": "happen.png",
+  "description": "Happen is an embedded feedback collection platform that allows businesses to capture user feedback directly from their websites using a lightweight script widget. Users generate a widget tied to their account and embed it via a script tag, enabling visitors to submit feedback in real time. Built a multi-tenant SaaS architecture with a dynamic widget loader, API ingestion pipeline, and dashboard for aggregating and analyzing feedback across products.",
+  "stack": ["Next.js", "React", "Firebase", "Node.js", "Vercel"]
+},
   {
     "name": "Fullstack Bug Tracker",
     "url": "https://bug-tracker-vercel.vercel.app/",
@@ -9,17 +36,26 @@
   },
  {
     "name": "Handwritten Digit Recognition with CNNs",
-   
+     "image": "https://www.mathworks.com/products/demos/machine-learning/handwriting_recognition/handwriting_recognition/_jcr_content/mainParsys/image_0.adapt.full.medium.png/1469940824221.png",
+
     "github":"https://github.com/RKirlew/Handwritten-Digit-Recognizer",
        "description": "Developed a Convolutional Neural Network (CNN) model for classifying handwritten digits using the MNIST dataset, achieving a test accuracy of 90%. Designed a model with 64 convolutional filters, MaxPooling layers, and Dropout to reduce overfitting and improve generalization. Optimized training using EarlyStopping and ModelCheckpoint, reducing training time by 20% while maintaining high accuracy.",
     "stack": ["Keras", "Tensorflow", "Python","MNIST Dataset"]
   },
 
+  {
+  "name": "Perceptron From Scratch",
+  "image": "https://db0dce98.rocketcdn.me/en/files/2021/04/illu_perceptron_blog-138.png",
+  "github": "https://github.com/RKirlew/Simple-Perceptron-Implementation",
+  "description": "A C++ implementation of a Perceptron model, inspired by Frank Rosenblatt's original 1957 design. It demonstrates how weighted inputs, bias, and threshold combine to make binary decisions, simulating the behavior of a neuron.",
+  "stack": ["C++", "OOP", "Neural Networks"]
+},
+
 {
     "name": "Custom Named Entity Recognition (NER) Model Development",
        "github": "https://github.com/RKirlew/Custom-Resume-NER-Model-Development-with-spaCy",
     "image": "ner.png",
-    "description": "This project allowed users to create, track, and manage bugs in real-time, boosting productivity and streamlining bug management. Implemented state management using React Context API, enhancing performance and scalability. Successfully achieved 99.9% uptime and reduced deployment time by 40% through deployment on Vercel.",
+    "description": "Developed a custom Named Entity Recognition (NER) model using spaCy, trained on manually annotated data to accurately extract domain-specific entities from text. The project included building a clean annotation pipeline, training the model on structured JSON data, and validating its performance on unseen examples.",
     "stack": ["spaCy", "Python", "NLP","JSON","scikit-learn"]
   }, 
 
