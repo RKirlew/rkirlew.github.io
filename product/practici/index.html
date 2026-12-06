@@ -5,473 +5,396 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Practici — Product Case Study | Raheem Kirlew</title>
+    <title>Practici | Product Case Study</title>
+    <meta name="description" content="How I built and grew Practici, an AI-powered study platform that turned learning materials into interactive practice.">
 
-    <link rel="stylesheet" href="../product.css">
+    <link rel="stylesheet" href="practici.css">
 
-    <style>
-        .case-study {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 75px 32px 100px;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-bottom: 55px;
-            color: var(--accent);
-            font-size: 0.85rem;
-            font-weight: 600;
-        }
-
-        .case-hero {
-            margin-bottom: 55px;
-        }
-
-        .case-hero h1 {
-            color: var(--accent-dark);
-            font-size: clamp(3rem, 7vw, 5.5rem);
-            margin: 15px 0;
-            letter-spacing: -0.045em;
-        }
-
-        .case-subtitle {
-            max-width: 700px;
-            color: var(--muted);
-            font-size: 1.15rem;
-            line-height: 1.8;
-        }
-
-        .case-meta {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            padding: 25px 0;
-            margin: 35px 0;
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .meta-label {
-            display: block;
-            margin-bottom: 7px;
-            color: var(--muted);
-            font-size: 0.68rem;
-            font-weight: 700;
-            letter-spacing: 0.1em;
-        }
-
-        .meta-value {
-            color: var(--accent-dark);
-            font-weight: 600;
-            font-size: 0.9rem;
-        }
-
-        .metric-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
-            margin: 40px 0 65px;
-        }
-
-        .metric {
-            padding: 25px;
-            background: #F0ECF5;
-            border: 1px solid var(--border);
-            border-radius: 7px;
-        }
-
-        .metric strong {
-            display: block;
-            color: var(--accent-dark);
-            font-family: 'Playfair Display', serif;
-            font-size: 2.3rem;
-            line-height: 1.2;
-        }
-
-        .metric span {
-            display: block;
-            margin-top: 8px;
-            color: var(--muted);
-            font-size: 0.8rem;
-        }
-
-        .case-section {
-            margin: 65px 0;
-        }
-
-        .case-section h2 {
-            color: var(--accent-dark);
-            font-size: 2rem;
-            margin-bottom: 18px;
-        }
-
-        .case-section p,
-        .case-section li {
-            color: var(--muted);
-            line-height: 1.9;
-        }
-
-        .case-section ul {
-            padding-left: 22px;
-        }
-
-        .case-gallery {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 18px;
-            margin: 35px 0;
-            padding: 20px;
-            background: linear-gradient(135deg, #E8E3F0, #F2EFF7);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-        }
-
-        .case-gallery img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            max-height: 360px;
-            object-fit: contain;
-            background: white;
-            border-radius: 5px;
-            box-shadow: 0 5px 16px rgba(41, 35, 50, 0.1);
-        }
-
-        .highlight {
-            padding: 25px 28px;
-            margin: 35px 0;
-            background: #F0ECF5;
-            border-left: 4px solid var(--green);
-            border-radius: 0 6px 6px 0;
-        }
-
-        .highlight p {
-            margin: 0;
-            color: var(--accent-dark);
-            font-size: 1.05rem;
-        }
-
-        .takeaways {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .takeaway {
-            padding: 22px;
-            border: 1px solid var(--border);
-            border-radius: 7px;
-        }
-
-        .takeaway h3 {
-            margin-top: 0;
-            color: var(--accent-dark);
-            font-size: 1rem;
-        }
-
-        .takeaway p {
-            margin-bottom: 0;
-            font-size: 0.9rem;
-        }
-
-        .case-footer {
-            padding-top: 35px;
-            border-top: 1px solid var(--border);
-        }
-
-        @media (max-width: 700px) {
-            .case-study {
-                padding: 45px 20px 70px;
-            }
-
-            .case-meta,
-            .metric-grid,
-            .takeaways {
-                grid-template-columns: 1fr;
-            }
-
-            .case-gallery {
-                grid-template-columns: 1fr;
-                padding: 12px;
-            }
-
-            .case-gallery img {
-                max-height: 300px;
-            }
-
-            .metric strong {
-                font-size: 2rem;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <header class="navigation">
-        <a href="../index.html" class="brand">RK<span>.</span></a>
+    <header class="practici-header">
+        <a href="../index.html" class="practici-logo">RK<span>.</span></a>
 
         <nav>
-            <a href="../index.html">Portfolio</a>
-            <a href="../index.html#work" class="active">Work</a>
-            <a href="mailto:raheem.kirlew.ibm@gmail.com">Contact</a>
+            <a href="../index.html">Product Portfolio</a>
+            <a href="../../index.html">Engineering Portfolio</a>
         </nav>
     </header>
 
-    <main class="case-study">
+    <main class="practici-page">
 
-        <a href="../index.html" class="back-link">
-            ← Back to product portfolio
-        </a>
+        <!-- HERO -->
+        <section class="practici-hero">
+            <div class="practici-hero-content">
+                <p class="eyebrow">PRODUCT CASE STUDY / 01</p>
 
-        <section class="case-hero">
-            <p class="eyebrow">PRODUCT CASE STUDY / 01</p>
+                <h1>Practici<span>.</span></h1>
 
-            <h1>Practici</h1>
+                <p class="practici-subtitle">
+                    Building an AI-powered study platform that helped
+                    students turn learning materials into interactive
+                    practice. From product development to user acquisition,
+                    I took the product from an idea to a platform with a
+                    growing student audience.
+                </p>
 
-            <p class="case-subtitle">
-                Building an AI-powered study platform to help students
-                turn learning materials into interactive practice.
-                From product development to user acquisition, I took
-                the product from an idea to a platform with a growing
-                student audience.
-            </p>
-
-            <div class="case-meta">
-                <div>
-                    <span class="meta-label">ROLE</span>
-                    <span class="meta-value">Product & Development</span>
+                <div class="practici-tags">
+                    <span>AI Education</span>
+                    <span>Product Development</span>
+                    <span>User Acquisition</span>
+                    <span>Independent Project</span>
                 </div>
 
-                <div>
-                    <span class="meta-label">PRODUCT TYPE</span>
-                    <span class="meta-value">AI Education</span>
+                <div class="practici-meta">
+                    <div>
+                        <span class="meta-label">ROLE</span>
+                        <strong>Product &amp; Development</strong>
+                    </div>
+
+                    <div>
+                        <span class="meta-label">PRODUCT TYPE</span>
+                        <strong>AI Education</strong>
+                    </div>
+
+                    <div>
+                        <span class="meta-label">INVOLVEMENT</span>
+                        <strong>Independent Project</strong>
+                    </div>
                 </div>
-
-                <div>
-                    <span class="meta-label">INVOLVEMENT</span>
-                    <span class="meta-value">Independent Project</span>
-                </div>
-            </div>
-        </section>
-
-        <section class="metric-grid">
-            <div class="metric">
-                <strong>1,300</strong>
-                <span>Monthly active users reported</span>
             </div>
 
-            <div class="metric">
-                <strong>400+</strong>
-                <span>Registered students reported</span>
-            </div>
-
-            <div class="metric">
-                <strong>$300</strong>
-                <span>Google Ads spend</span>
-            </div>
-        </section>
-
-        <section class="case-section">
-            <p class="section-label">01 — THE OPPORTUNITY</p>
-            <h2>Making studying more interactive</h2>
-
-            <p>
-                Students often have access to plenty of learning
-                material but still struggle to turn that material
-                into effective practice. Reviewing notes and reading
-                textbooks does not always provide the repetition
-                and feedback needed to reinforce understanding.
-            </p>
-
-            <p>
-                I wanted to explore how AI could make that process
-                easier. Practici was built around the idea that
-                students should be able to use their existing
-                learning materials to generate interactive study
-                experiences.
-            </p>
-        </section>
-
-        <section class="case-section">
-            <p class="section-label">02 — THE PRODUCT</p>
-            <h2>From learning material to practice</h2>
-
-            <p>
-                Practici allowed students to generate study
-                activities from their learning materials.
-                The experience focused on reducing the effort
-                between reviewing content and actively testing
-                knowledge.
-            </p>
-
-            <div class="case-gallery">
+            <div class="practici-hero-visual">
                 <img
                     src="../images/PRACTICI.png"
-                    alt="Practici platform interface"
-                >
-
-                <img
-                    src="../images/practici-generate.png"
-                    alt="Practici study generation interface"
+                    alt="Practici study platform interface"
+                    class="practici-hero-image"
                 >
             </div>
+        </section>
 
-            <p>
-                The product was an opportunity to explore how
-                generative AI could fit into a practical student
-                workflow rather than simply providing another
-                general-purpose chatbot.
+        <!-- TRACTION -->
+        <section class="practici-metrics-section">
+            <div class="section-heading">
+                <p class="eyebrow">AT A GLANCE</p>
+                <h2>From idea to an active student audience.</h2>
+            </div>
+
+            <div class="practici-metrics">
+                <article class="metric-card">
+                    <strong>1,300</strong>
+                    <span>Monthly active users reported</span>
+                </article>
+
+                <article class="metric-card">
+                    <strong>400+</strong>
+                    <span>Registered students reported</span>
+                </article>
+
+                <article class="metric-card">
+                    <strong>$300</strong>
+                    <span>Google Ads spend</span>
+                </article>
+            </div>
+
+            <p class="metrics-note">
+                Figures reported during the product's period of operation.
             </p>
         </section>
 
-        <section class="case-section">
-            <p class="section-label">03 — MY CONTRIBUTION</p>
-            <h2>Building and growing the product</h2>
+        <!-- OPPORTUNITY -->
+        <section class="practici-section">
+            <div class="section-heading">
+                <p class="eyebrow">01 / THE OPPORTUNITY</p>
+                <h2>Making studying more interactive.</h2>
+            </div>
 
-            <p>
-                I worked across the product lifecycle, from
-                shaping the initial experience to developing
-                the platform and attracting users.
-            </p>
+            <div class="practici-overview-grid">
+                <div class="practici-overview-main">
+                    <p>
+                        Students often have access to plenty of learning
+                        material but still struggle to turn that material
+                        into effective practice. Reviewing notes and reading
+                        textbooks does not always provide the repetition
+                        and feedback needed to reinforce understanding.
+                    </p>
 
-            <ul>
-                <li>
-                    Defined the product concept and its core
-                    student-focused use case.
-                </li>
-                <li>
-                    Built the application and developed its
-                    AI-powered study workflows.
-                </li>
-                <li>
-                    Used Google Ads to experiment with paid
-                    acquisition, spending approximately $300.
-                </li>
-                <li>
-                    Promoted Practici through organic channels
-                    and submitted it to There's An AI For That.
-                </li>
-                <li>
-                    Observed user interest and used the experience
-                    to learn about product adoption and growth.
-                </li>
-            </ul>
+                    <p>
+                        I wanted to explore how AI could make that process
+                        easier. Practici was built around the idea that
+                        students should be able to use their existing
+                        learning materials to generate interactive study
+                        experiences.
+                    </p>
+                </div>
+
+                <aside class="practici-callout">
+                    <span class="callout-label">PRODUCT OPPORTUNITY</span>
+                    <h3>
+                        Reduce the gap between consuming learning material
+                        and actively testing knowledge.
+                    </h3>
+                </aside>
+            </div>
         </section>
 
-        <section class="case-section">
-            <p class="section-label">04 — TRACTION</p>
-            <h2>Taking the idea beyond an MVP</h2>
+        <!-- PRODUCT -->
+        <section class="practici-section">
+            <div class="section-heading">
+                <p class="eyebrow">02 / THE PRODUCT</p>
+                <h2>From learning material to practice.</h2>
 
-            <p>
-                Practici attracted a student audience, with
-                approximately 1,300 monthly active users and
-                more than 400 registered students reported
-                during its operation.
-            </p>
+                <p class="section-description">
+                    Practici allowed students to generate study activities
+                    from their learning materials. The experience focused
+                    on reducing the effort between reviewing content and
+                    actively testing knowledge.
+                </p>
+            </div>
 
-            <p>
-                The project also generated external interest,
-                including an expression of interest from a
-                third party to acquire the product. I ultimately
-                chose not to pursue the offer.
-            </p>
+            <div class="practici-gallery">
+                <figure class="gallery-main">
+                    <img
+                        src="../images/PRACTICI.png"
+                        alt="Practici platform interface"
+                    >
+                    <figcaption>Practici study platform</figcaption>
+                </figure>
 
-            <div class="highlight">
+                <figure class="gallery-secondary">
+                    <img
+                        src="../images/practici-generate.png"
+                        alt="Practici study generation interface"
+                    >
+                    <figcaption>AI-powered study generation</figcaption>
+                </figure>
+            </div>
+
+            <div class="practici-product-note">
                 <p>
-                    The most important outcome was learning how
-                    to take a product beyond implementation:
-                    finding users, testing acquisition channels,
-                    and seeing how people actually respond to
-                    what you build.
+                    The product was an opportunity to explore how
+                    generative AI could fit into a practical student
+                    workflow rather than simply providing another
+                    general-purpose chatbot.
                 </p>
             </div>
         </section>
 
-        <section class="case-section">
-            <p class="section-label">05 — REFLECTION</p>
-            <h2>What I would approach differently</h2>
+        <!-- CONTRIBUTION -->
+        <section class="practici-section">
+            <div class="section-heading">
+                <p class="eyebrow">03 / MY CONTRIBUTION</p>
+                <h2>Building and growing the product.</h2>
 
-            <p>
-                Practici taught me that getting a product into
-                users' hands is only one part of building
-                something sustainable. Product quality,
-                maintainability, retention, and a clear
-                understanding of user needs matter just as much.
-            </p>
+                <p class="section-description">
+                    I worked across the product lifecycle, from shaping
+                    the initial experience to developing the platform
+                    and attracting users.
+                </p>
+            </div>
 
-            <p>
-                As the product evolved, the codebase became
-                increasingly difficult to maintain. I would
-                approach the project differently today by
-                establishing clearer architecture earlier,
-                prioritizing a smaller set of core workflows,
-                and building a more deliberate process for
-                collecting and acting on user feedback.
-            </p>
+            <div class="practici-contributions">
+                <article class="contribution-card">
+                    <span>01</span>
+                    <div>
+                        <h3>Product direction</h3>
+                        <p>
+                            Defined the product concept and its core
+                            student-focused use case.
+                        </p>
+                    </div>
+                </article>
 
-            <p>
-                Although Practici is no longer active, it remains
-                one of my most valuable product-building
-                experiences.
-            </p>
+                <article class="contribution-card">
+                    <span>02</span>
+                    <div>
+                        <h3>Product development</h3>
+                        <p>
+                            Built the application and developed its
+                            AI-powered study workflows.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="contribution-card">
+                    <span>03</span>
+                    <div>
+                        <h3>Paid acquisition</h3>
+                        <p>
+                            Used Google Ads to experiment with paid
+                            acquisition, spending approximately $300.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="contribution-card">
+                    <span>04</span>
+                    <div>
+                        <h3>Organic distribution</h3>
+                        <p>
+                            Promoted Practici through organic channels
+                            and submitted it to There's An AI For That.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="contribution-card">
+                    <span>05</span>
+                    <div>
+                        <h3>Growth learning</h3>
+                        <p>
+                            Observed user interest and used the experience
+                            to learn about product adoption and growth.
+                        </p>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section class="case-section">
-            <p class="section-label">KEY TAKEAWAYS</p>
-            <h2>What I learned</h2>
+        <!-- TRACTION -->
+        <section class="practici-section">
+            <div class="section-heading">
+                <p class="eyebrow">04 / TRACTION</p>
+                <h2>Taking the idea beyond an MVP.</h2>
+            </div>
 
-            <div class="takeaways">
-                <div class="takeaway">
+            <div class="practici-traction-grid">
+                <div class="practici-traction-copy">
+                    <p>
+                        Practici attracted a student audience, with
+                        approximately 1,300 monthly active users and
+                        more than 400 registered students reported
+                        during its operation.
+                    </p>
+
+                    <p>
+                        The project also generated external interest,
+                        including an expression of interest from a
+                        third party to acquire the product. I ultimately
+                        chose not to pursue the offer.
+                    </p>
+                </div>
+
+                <aside class="practici-traction-highlight">
+                    <span class="callout-label">THE BIGGER LESSON</span>
+                    <h3>
+                        Building a product is only part of the work.
+                        Finding users and learning from their response
+                        is just as important.
+                    </h3>
+                </aside>
+            </div>
+        </section>
+
+        <!-- REFLECTION -->
+        <section class="practici-section">
+            <div class="section-heading">
+                <p class="eyebrow">05 / REFLECTION</p>
+                <h2>What I would approach differently.</h2>
+            </div>
+
+            <div class="practici-reflection">
+                <p>
+                    Practici taught me that getting a product into
+                    users' hands is only one part of building
+                    something sustainable. Product quality,
+                    maintainability, retention, and a clear
+                    understanding of user needs matter just as much.
+                </p>
+
+                <p>
+                    As the product evolved, the codebase became
+                    increasingly difficult to maintain. I would
+                    approach the project differently today by
+                    establishing clearer architecture earlier,
+                    prioritizing a smaller set of core workflows,
+                    and building a more deliberate process for
+                    collecting and acting on user feedback.
+                </p>
+
+                <p>
+                    Although Practici is no longer active, it remains
+                    one of my most valuable product-building
+                    experiences.
+                </p>
+            </div>
+        </section>
+
+        <!-- TAKEAWAYS -->
+        <section class="practici-section">
+            <div class="section-heading">
+                <p class="eyebrow">06 / KEY TAKEAWAYS</p>
+                <h2>What I learned.</h2>
+            </div>
+
+            <div class="practici-takeaways">
+                <article class="takeaway-card">
+                    <span class="takeaway-label">01 / EXECUTION</span>
                     <h3>Product execution</h3>
                     <p>
                         Turning an idea into a working product
                         requires prioritization, iteration,
                         and practical trade-offs.
                     </p>
-                </div>
+                </article>
 
-                <div class="takeaway">
+                <article class="takeaway-card">
+                    <span class="takeaway-label">02 / GROWTH</span>
                     <h3>User acquisition</h3>
                     <p>
                         Building something useful does not
                         automatically bring users. Distribution
                         needs deliberate experimentation.
                     </p>
-                </div>
+                </article>
 
-                <div class="takeaway">
+                <article class="takeaway-card">
+                    <span class="takeaway-label">03 / ENGINEERING</span>
                     <h3>Technical decisions</h3>
                     <p>
                         Early architecture decisions affect
                         how quickly a product can evolve
                         and how much it costs to maintain.
                     </p>
-                </div>
+                </article>
 
-                <div class="takeaway">
+                <article class="takeaway-card">
+                    <span class="takeaway-label">04 / PRODUCT</span>
                     <h3>Product thinking</h3>
                     <p>
                         User activity and interest are useful
                         signals, but long-term value requires
                         understanding retention and outcomes.
                     </p>
-                </div>
+                </article>
             </div>
         </section>
 
-        <div class="case-footer">
-            <a href="../index.html" class="back-link">
-                ← Back to selected work
-            </a>
-        </div>
+        <!-- PROJECT STATUS -->
+        <section class="practici-status">
+            <div>
+                <p class="eyebrow">PROJECT STATUS</p>
+                <h2>Discontinued, but not forgotten.</h2>
+                <p>
+                    Practici is no longer active. The experience provided
+                    practical lessons in product development, user
+                    acquisition, and the challenges of maintaining
+                    an evolving product.
+                </p>
+            </div>
+
+            <span class="status-pill">Past Project</span>
+        </section>
 
     </main>
 
-    <footer style="max-width: 900px; margin: auto; padding: 30px 32px;">
+    <footer class="practici-footer">
+        <a href="../index.html">← Back to Product Portfolio</a>
         <span>© 2026 Raheem Kirlew</span>
-        <span>Product Portfolio</span>
     </footer>
 
 </body>

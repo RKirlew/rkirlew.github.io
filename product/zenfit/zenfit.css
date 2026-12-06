@@ -1,0 +1,363 @@
+
+/* ========================================
+   ZENFIT CASE STUDY
+======================================== */
+
+/* DESIGN SYSTEM */
+
+:root {
+    --zenfit-bg: #F7F5F9;
+    --zenfit-surface: #E8E3F0;
+    --zenfit-text: #292332;
+    --zenfit-muted: #766E80;
+    --zenfit-accent: #7652B5;
+    --zenfit-accent-dark: #35234F;
+    --zenfit-green: #A6C96A;
+    --zenfit-green-dark: #64833D;
+    --zenfit-border: #DED7E8;
+}
+
+/* GLOBAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--zenfit-bg);
+    color: var(--zenfit-text);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.site-header {
+    width: min(100% - 40px, 1100px);
+    margin: 0 auto;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--zenfit-border);
+}
+
+.back-link {
+    color: var(--zenfit-accent-dark);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.header-label {
+    color: var(--zenfit-muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+/* PAGE LAYOUT */
+
+.case-study {
+    width: min(100% - 40px, 900px);
+    margin: 0 auto;
+    padding: 55px 0 80px;
+}
+
+/* HERO */
+
+.case-hero {
+    padding: 65px 0 55px;
+    border-bottom: 1px solid var(--zenfit-border);
+}
+
+.project-number,
+.section-eyebrow,
+.meta-label {
+    color: var(--zenfit-muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.case-hero h1 {
+    margin: 15px 0;
+    color: var(--zenfit-accent-dark);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(3.5rem, 9vw, 6rem);
+    line-height: 1.05;
+}
+
+.case-subtitle {
+    max-width: 650px;
+    color: var(--zenfit-muted);
+    font-size: 1.25rem;
+    line-height: 1.7;
+}
+
+/* PROJECT METADATA */
+
+.case-meta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.case-meta div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.case-meta div span:last-child {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* CONTENT SECTIONS */
+
+.case-section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--zenfit-border);
+}
+
+.section-eyebrow {
+    margin-bottom: 18px;
+    color: var(--zenfit-accent);
+}
+
+.case-section h2 {
+    max-width: 720px;
+    margin: 0 0 25px;
+    color: var(--zenfit-accent-dark);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.2;
+}
+
+.case-section > p:not(.section-eyebrow) {
+    max-width: 720px;
+    margin-bottom: 18px;
+    color: var(--zenfit-muted);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+/* ZENFIT IMAGE GALLERY */
+
+.zenfit-showcase > p:not(.section-eyebrow) {
+    margin-bottom: 30px;
+}
+
+.zenfit-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+    margin-top: 35px;
+}
+
+.zenfit-gallery-item {
+    margin: 0;
+    padding: 14px;
+    background: var(--zenfit-surface);
+    border: 1px solid var(--zenfit-border);
+    border-radius: 8px;
+}
+
+.zenfit-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: contain;
+    object-position: center;
+    background: #fff;
+    border-radius: 5px;
+}
+
+.zenfit-gallery-item figcaption {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 2px 3px;
+    color: var(--zenfit-accent-dark);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.zenfit-gallery-item figcaption span {
+    color: var(--zenfit-accent);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+}
+
+/* INSIGHT CARDS */
+
+.insight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 35px;
+}
+
+.insight-card {
+    padding: 25px;
+    background: var(--zenfit-surface);
+    border: 1px solid var(--zenfit-border);
+    border-radius: 8px;
+}
+
+.insight-number {
+    color: var(--zenfit-accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.insight-card h3 {
+    margin: 15px 0 10px;
+    color: var(--zenfit-accent-dark);
+    font-size: 1.1rem;
+}
+
+.insight-card p {
+    color: var(--zenfit-muted);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+/* DESIGN PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.process-grid article {
+    padding: 25px;
+    background: var(--zenfit-surface);
+    border-radius: 8px;
+}
+
+.process-step {
+    color: var(--zenfit-green-dark);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.process-grid h3 {
+    margin: 12px 0 10px;
+    color: var(--zenfit-accent-dark);
+}
+
+.process-grid p {
+    color: var(--zenfit-muted);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+/* REFLECTION */
+
+.reflection-card {
+    margin-top: 35px;
+    padding: 30px;
+    background: var(--zenfit-surface);
+    border-left: 4px solid var(--zenfit-accent);
+    border-radius: 5px;
+}
+
+.reflection-card p {
+    margin: 15px 0 0;
+    color: var(--zenfit-accent-dark);
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    line-height: 1.6;
+}
+
+/* PROJECT STATUS */
+
+.project-status {
+    background: transparent;
+}
+
+/* FOOTER */
+
+.case-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 35px;
+}
+
+.case-footer a {
+    color: var(--zenfit-accent-dark);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.case-footer span {
+    color: var(--zenfit-muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .site-header {
+        width: calc(100% - 32px);
+    }
+
+    .case-study {
+        width: min(100% - 32px, 900px);
+        padding-top: 30px;
+    }
+
+    .case-hero {
+        padding: 45px 0;
+    }
+
+    .case-meta {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .case-section {
+        padding: 45px 0;
+    }
+
+    .zenfit-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .zenfit-gallery-item img {
+        height: 400px;
+    }
+
+    .insight-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-card p {
+        font-size: 1.2rem;
+    }
+
+    .case-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

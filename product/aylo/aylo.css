@@ -1,0 +1,589 @@
+
+/* =========================================
+   AYLO CASE STUDY
+   Standalone stylesheet
+========================================= */
+
+:root {
+    --aylo-bg: #F7F5F9;
+    --aylo-surface: #E8E3F0;
+    --aylo-text: #292332;
+    --aylo-muted: #766E80;
+    --aylo-accent: #7652B5;
+    --aylo-accent-dark: #35234F;
+    --aylo-green: #A6C96A;
+    --aylo-green-dark: #64833D;
+    --aylo-border: #DED7E8;
+    --aylo-white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--aylo-bg);
+    color: var(--aylo-text);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* HEADER */
+
+.aylo-header {
+    width: 100%;
+    min-height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--aylo-border);
+}
+
+.aylo-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.aylo-logo span {
+    color: var(--aylo-accent);
+}
+
+.aylo-header nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.aylo-header nav a {
+    color: var(--aylo-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.aylo-header nav a:hover {
+    color: var(--aylo-accent);
+}
+
+/* PAGE */
+
+.aylo-page {
+    width: min(1120px, 84%);
+    margin: 0 auto;
+}
+
+/* SHARED */
+
+.eyebrow {
+    color: var(--aylo-accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    max-width: 720px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.section-description {
+    max-width: 650px;
+    color: var(--aylo-muted);
+    margin-top: 18px;
+}
+
+/* HERO */
+
+.aylo-hero {
+    min-height: 600px;
+    padding: 90px 0 100px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.aylo-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(4rem, 8vw, 6.5rem);
+    line-height: 1;
+    letter-spacing: -0.06em;
+}
+
+.aylo-hero h1 span {
+    color: var(--aylo-accent);
+}
+
+.aylo-subtitle {
+    max-width: 480px;
+    color: var(--aylo-muted);
+    font-size: 1.1rem;
+    margin-top: 25px;
+}
+
+.aylo-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 28px;
+}
+
+.aylo-tags span {
+    padding: 7px 13px;
+    background: var(--aylo-surface);
+    border: 1px solid var(--aylo-border);
+    border-radius: 30px;
+    color: var(--aylo-accent-dark);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.aylo-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.aylo-meta div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.meta-label {
+    color: var(--aylo-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.aylo-meta strong {
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.aylo-hero-visual {
+    padding: 18px;
+    background: var(--aylo-surface);
+    border: 1px solid var(--aylo-border);
+    border-radius: 22px;
+    box-shadow: 0 25px 60px rgba(53, 35, 79, 0.10);
+}
+
+.aylo-dashboard-image {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+/* SECTIONS */
+
+.aylo-section {
+    padding: 95px 0;
+    border-top: 1px solid var(--aylo-border);
+}
+
+/* OVERVIEW */
+
+.aylo-overview-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.aylo-overview-main p {
+    color: var(--aylo-muted);
+    font-size: 1.02rem;
+    margin-bottom: 20px;
+}
+
+.aylo-callout {
+    padding: 32px;
+    background: var(--aylo-accent-dark);
+    color: var(--aylo-white);
+    border-radius: 16px;
+}
+
+.callout-label {
+    color: var(--aylo-green);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.aylo-callout h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.55rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 18px;
+}
+
+/* PROBLEM */
+
+.aylo-problem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.aylo-problem-card {
+    padding: 30px;
+    background: var(--aylo-white);
+    border: 1px solid var(--aylo-border);
+    border-radius: 15px;
+}
+
+.problem-number {
+    color: var(--aylo-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.aylo-problem-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    margin: 22px 0 12px;
+}
+
+.aylo-problem-card p {
+    color: var(--aylo-muted);
+    font-size: 0.9rem;
+}
+
+/* PRODUCT */
+
+.aylo-product-layout {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.aylo-product-image {
+    padding: 15px;
+    background: var(--aylo-surface);
+    border: 1px solid var(--aylo-border);
+    border-radius: 18px;
+}
+
+.aylo-product-image img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.aylo-product-features {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.aylo-product-features article {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.aylo-product-features article > span {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: var(--aylo-surface);
+    border-radius: 50%;
+    color: var(--aylo-accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.aylo-product-features h3 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.aylo-product-features p {
+    color: var(--aylo-muted);
+    font-size: 0.88rem;
+}
+
+/* WORKFLOW */
+
+.aylo-workflow {
+    display: grid;
+    grid-template-columns: 1fr 35px 1fr 35px 1fr 35px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.workflow-step {
+    min-height: 185px;
+    padding: 23px 17px;
+    background: var(--aylo-white);
+    border: 1px solid var(--aylo-border);
+    border-radius: 14px;
+}
+
+.workflow-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    background: var(--aylo-accent-dark);
+    border-radius: 50%;
+    color: var(--aylo-white);
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.workflow-step h3 {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.workflow-step p {
+    color: var(--aylo-muted);
+    font-size: 0.8rem;
+}
+
+.workflow-connector {
+    height: 1px;
+    background: var(--aylo-accent);
+}
+
+/* PRODUCT THINKING */
+
+.aylo-thinking-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.thinking-card {
+    padding: 30px;
+    background: var(--aylo-surface);
+    border-radius: 15px;
+}
+
+.thinking-label {
+    color: var(--aylo-accent);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.thinking-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    line-height: 1.35;
+    margin: 20px 0 12px;
+}
+
+.thinking-card p {
+    color: var(--aylo-muted);
+    font-size: 0.88rem;
+}
+
+/* REFLECTION */
+
+.aylo-reflection {
+    max-width: 850px;
+    padding: 40px;
+    background: var(--aylo-white);
+    border: 1px solid var(--aylo-border);
+    border-radius: 16px;
+}
+
+.aylo-reflection p {
+    color: var(--aylo-muted);
+    margin-bottom: 20px;
+}
+
+.aylo-reflection p:last-child {
+    margin-bottom: 0;
+}
+
+/* STATUS */
+
+.aylo-status {
+    margin: 30px 0 90px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: var(--aylo-accent-dark);
+    border-radius: 18px;
+    color: var(--aylo-white);
+}
+
+.aylo-status .eyebrow {
+    color: var(--aylo-green);
+}
+
+.aylo-status h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.aylo-status p:not(.eyebrow) {
+    max-width: 650px;
+    color: #D8D0E1;
+    font-size: 0.9rem;
+}
+
+.status-pill {
+    flex-shrink: 0;
+    padding: 9px 15px;
+    background: rgba(166, 201, 106, 0.15);
+    border: 1px solid rgba(166, 201, 106, 0.4);
+    border-radius: 30px;
+    color: var(--aylo-green);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.aylo-footer {
+    min-height: 85px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--aylo-border);
+    color: var(--aylo-muted);
+    font-size: 0.8rem;
+}
+
+.aylo-footer a {
+    color: var(--aylo-accent);
+    font-weight: 700;
+}
+
+.aylo-footer a:hover {
+    color: var(--aylo-accent-dark);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .aylo-hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .aylo-hero-visual {
+        max-width: 750px;
+    }
+
+    .aylo-overview-grid,
+    .aylo-product-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .aylo-workflow {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .workflow-connector {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+    .aylo-header {
+        padding: 0 6%;
+    }
+
+    .aylo-header nav {
+        gap: 15px;
+    }
+
+    .aylo-header nav a {
+        font-size: 0.72rem;
+    }
+
+    .aylo-page {
+        width: 88%;
+    }
+
+    .aylo-hero {
+        padding: 65px 0 75px;
+        min-height: auto;
+    }
+
+    .aylo-meta {
+        gap: 20px;
+    }
+
+    .aylo-section {
+        padding: 70px 0;
+    }
+
+    .aylo-overview-grid {
+        gap: 25px;
+    }
+
+    .aylo-problem-grid,
+    .aylo-thinking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aylo-workflow {
+        grid-template-columns: 1fr;
+    }
+
+    .workflow-step {
+        min-height: auto;
+    }
+
+    .aylo-status {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+        margin-bottom: 65px;
+    }
+
+    .aylo-status h2 {
+        font-size: 1.65rem;
+    }
+
+    .aylo-footer {
+        padding: 20px 6%;
+    }
+}

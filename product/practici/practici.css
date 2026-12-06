@@ -1,0 +1,615 @@
+
+/* =========================================
+   PRACTICI CASE STUDY
+   Standalone stylesheet
+========================================= */
+
+:root {
+    --practici-bg: #F7F5F9;
+    --practici-surface: #E8E3F0;
+    --practici-text: #292332;
+    --practici-muted: #766E80;
+    --practici-accent: #7652B5;
+    --practici-accent-dark: #35234F;
+    --practici-green: #A6C96A;
+    --practici-green-dark: #64833D;
+    --practici-border: #DED7E8;
+    --practici-white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--practici-bg);
+    color: var(--practici-text);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* HEADER */
+
+.practici-header {
+    width: 100%;
+    min-height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--practici-border);
+}
+
+.practici-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.practici-logo span {
+    color: var(--practici-accent);
+}
+
+.practici-header nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.practici-header nav a {
+    color: var(--practici-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.practici-header nav a:hover {
+    color: var(--practici-accent);
+}
+
+/* PAGE */
+
+.practici-page {
+    width: min(1120px, 84%);
+    margin: 0 auto;
+}
+
+/* SHARED */
+
+.eyebrow {
+    color: var(--practici-accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    max-width: 720px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.section-description {
+    max-width: 650px;
+    color: var(--practici-muted);
+    margin-top: 18px;
+}
+
+/* HERO */
+
+.practici-hero {
+    min-height: 600px;
+    padding: 90px 0 100px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.practici-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(4rem, 8vw, 6.5rem);
+    line-height: 1;
+    letter-spacing: -0.06em;
+}
+
+.practici-hero h1 span {
+    color: var(--practici-accent);
+}
+
+.practici-subtitle {
+    max-width: 480px;
+    color: var(--practici-muted);
+    font-size: 1.1rem;
+    margin-top: 25px;
+}
+
+.practici-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 28px;
+}
+
+.practici-tags span {
+    padding: 7px 13px;
+    background: var(--practici-surface);
+    border: 1px solid var(--practici-border);
+    border-radius: 30px;
+    color: var(--practici-accent-dark);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.practici-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.practici-meta div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.meta-label {
+    color: var(--practici-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.practici-meta strong {
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.practici-hero-visual {
+    padding: 18px;
+    background: var(--practici-surface);
+    border: 1px solid var(--practici-border);
+    border-radius: 22px;
+    box-shadow: 0 25px 60px rgba(53, 35, 79, 0.10);
+}
+
+.practici-hero-image {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+/* METRICS */
+
+.practici-metrics-section {
+    padding: 65px 0 85px;
+    border-top: 1px solid var(--practici-border);
+}
+
+.practici-metrics-section .section-heading {
+    margin-bottom: 30px;
+}
+
+.practici-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.metric-card {
+    padding: 30px;
+    background: var(--practici-surface);
+    border: 1px solid var(--practici-border);
+    border-radius: 15px;
+}
+
+.metric-card strong {
+    display: block;
+    color: var(--practici-accent-dark);
+    font-family: "Playfair Display", serif;
+    font-size: 2.7rem;
+    line-height: 1.2;
+}
+
+.metric-card span {
+    display: block;
+    color: var(--practici-muted);
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+.metrics-note {
+    color: var(--practici-muted);
+    font-size: 0.75rem;
+    margin-top: 15px;
+}
+
+/* SECTIONS */
+
+.practici-section {
+    padding: 95px 0;
+    border-top: 1px solid var(--practici-border);
+}
+
+/* OPPORTUNITY */
+
+.practici-overview-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.practici-overview-main p {
+    color: var(--practici-muted);
+    font-size: 1.02rem;
+    margin-bottom: 20px;
+}
+
+.practici-callout {
+    padding: 32px;
+    background: var(--practici-accent-dark);
+    color: var(--practici-white);
+    border-radius: 16px;
+}
+
+.callout-label {
+    color: var(--practici-green);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.practici-callout h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.55rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 18px;
+}
+
+/* PRODUCT GALLERY */
+
+.practici-gallery {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: stretch;
+    gap: 20px;
+    padding: 18px;
+    background: var(--practici-surface);
+    border: 1px solid var(--practici-border);
+    border-radius: 18px;
+}
+
+.practici-gallery figure {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.practici-gallery img {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    max-height: 430px;
+    object-fit: contain;
+    background: var(--practici-white);
+    border-radius: 10px;
+}
+
+.practici-gallery figcaption {
+    color: var(--practici-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.practici-product-note {
+    max-width: 800px;
+    margin-top: 30px;
+}
+
+.practici-product-note p {
+    color: var(--practici-muted);
+    font-size: 0.95rem;
+}
+
+/* CONTRIBUTIONS */
+
+.practici-contributions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contribution-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 25px 28px;
+    background: var(--practici-white);
+    border: 1px solid var(--practici-border);
+    border-radius: 14px;
+}
+
+.contribution-card > span {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: var(--practici-surface);
+    border-radius: 50%;
+    color: var(--practici-accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.contribution-card h3 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.contribution-card p {
+    color: var(--practici-muted);
+    font-size: 0.88rem;
+}
+
+/* TRACTION */
+
+.practici-traction-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+    gap: 55px;
+}
+
+.practici-traction-copy p {
+    color: var(--practici-muted);
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.practici-traction-highlight {
+    padding: 32px;
+    background: var(--practici-accent-dark);
+    color: var(--practici-white);
+    border-radius: 16px;
+}
+
+.practici-traction-highlight h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.55rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 18px;
+}
+
+/* REFLECTION */
+
+.practici-reflection {
+    max-width: 850px;
+    padding: 40px;
+    background: var(--practici-white);
+    border: 1px solid var(--practici-border);
+    border-radius: 16px;
+}
+
+.practici-reflection p {
+    color: var(--practici-muted);
+    margin-bottom: 20px;
+}
+
+.practici-reflection p:last-child {
+    margin-bottom: 0;
+}
+
+/* TAKEAWAYS */
+
+.practici-takeaways {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.takeaway-card {
+    padding: 30px;
+    background: var(--practici-surface);
+    border-radius: 15px;
+}
+
+.takeaway-label {
+    color: var(--practici-accent);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.takeaway-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    line-height: 1.35;
+    margin: 18px 0 12px;
+}
+
+.takeaway-card p {
+    color: var(--practici-muted);
+    font-size: 0.88rem;
+}
+
+/* PROJECT STATUS */
+
+.practici-status {
+    margin: 30px 0 90px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: var(--practici-accent-dark);
+    border-radius: 18px;
+    color: var(--practici-white);
+}
+
+.practici-status .eyebrow {
+    color: var(--practici-green);
+}
+
+.practici-status h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.practici-status p:not(.eyebrow) {
+    max-width: 650px;
+    color: #D8D0E1;
+    font-size: 0.9rem;
+}
+
+.status-pill {
+    flex-shrink: 0;
+    padding: 9px 15px;
+    background: rgba(166, 201, 106, 0.15);
+    border: 1px solid rgba(166, 201, 106, 0.4);
+    border-radius: 30px;
+    color: var(--practici-green);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.practici-footer {
+    min-height: 85px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--practici-border);
+    color: var(--practici-muted);
+    font-size: 0.8rem;
+}
+
+.practici-footer a {
+    color: var(--practici-accent);
+    font-weight: 700;
+}
+
+.practici-footer a:hover {
+    color: var(--practici-accent-dark);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .practici-hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .practici-hero-visual {
+        max-width: 750px;
+    }
+
+    .practici-overview-grid,
+    .practici-traction-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .practici-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .practici-header {
+        padding: 0 6%;
+    }
+
+    .practici-header nav {
+        gap: 15px;
+    }
+
+    .practici-header nav a {
+        font-size: 0.72rem;
+    }
+
+    .practici-page {
+        width: 88%;
+    }
+
+    .practici-hero {
+        padding: 65px 0 75px;
+        min-height: auto;
+    }
+
+    .practici-meta {
+        gap: 20px;
+    }
+
+    .practici-metrics-section,
+    .practici-section {
+        padding: 70px 0;
+    }
+
+    .practici-metrics {
+        grid-template-columns: 1fr;
+    }
+
+    .practici-gallery {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+
+    .practici-gallery img {
+        min-height: 180px;
+        max-height: 320px;
+    }
+
+    .practici-takeaways {
+        grid-template-columns: 1fr;
+    }
+
+    .practici-status {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+        margin-bottom: 65px;
+    }
+
+    .practici-status h2 {
+        font-size: 1.65rem;
+    }
+
+    .practici-footer {
+        padding: 20px 6%;
+        gap: 15px;
+    }
+}
