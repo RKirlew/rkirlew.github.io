@@ -1,0 +1,730 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --background: #F7F5F9;
+    --surface: #E8E3F0;
+    --text: #292332;
+    --muted: #766E80;
+    --accent: #7652B5;
+    --accent-dark: #35234F;
+    --green: #A6C96A;
+    --green-dark: #64833D;
+    --border: #DED7E8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.navigation {
+    max-width: 1160px;
+    margin: auto;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent-dark);
+}
+
+.brand span {
+    color: var(--green-dark);
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+    font-size: 0.85rem;
+}
+
+nav a {
+    color: var(--muted);
+}
+
+nav a.active,
+nav a:hover {
+    color: var(--accent);
+}
+
+main {
+    max-width: 1160px;
+    margin: auto;
+    padding: 0 32px;
+}
+
+.hero {
+    padding: 125px 0 115px;
+    max-width: 850px;
+}
+
+.eyebrow,
+.section-label,
+.project-number {
+    color: var(--green-dark);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.hero h1 {
+    color: var(--accent-dark);
+    font-size: clamp(3.2rem, 7vw, 6rem);
+    letter-spacing: -0.04em;
+    margin: 25px 0;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 590px;
+}
+
+
+.transit-preview {
+    height: 420px;
+    min-height: 0;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #E8E3F0,
+        #F2EFF7
+    );
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.transit-preview img {
+    width: 100%;
+    height: 100%;
+    max-height: 370px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 6px;
+    box-shadow: 0 5px 16px rgba(41, 35, 50, 0.12);
+}
+
+@media (max-width: 700px) {
+    .transit-preview {
+        height: 260px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .transit-preview img {
+        max-height: 230px;
+    }
+}
+
+
+
+.wellness-gallery {
+    height: 420px;
+    min-height: 0;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #E8E3F0,
+        #F2EFF7
+    );
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.wellness-gallery img {
+    width: 100%;
+    height: 100%;
+    max-height: 370px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 6px;
+    box-shadow: 0 5px 16px rgba(41, 35, 50, 0.12);
+}
+
+@media (max-width: 700px) {
+    .wellness-gallery {
+        height: 260px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .wellness-gallery img {
+        max-height: 230px;
+    }
+}
+
+.practici-gallery {
+    min-height: 0;
+    height: 420px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #E8E3F0,
+        #F2EFF7
+    );
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.practici-gallery img {
+    width: 100%;
+    height: 100%;
+    max-height: 370px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 6px;
+    box-shadow: 0 5px 16px rgba(41, 35, 50, 0.12);
+}
+
+@media (max-width: 700px) {
+    .practici-gallery {
+        height: 280px;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .practici-gallery img {
+        max-height: 250px;
+    }
+}
+.text-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* --------------------------------
+   Portfolio visual refinements
+-------------------------------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.7;
+}
+
+/* More deliberate page width and spacing */
+
+main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.hero {
+    padding-top: 110px;
+    padding-bottom: 105px;
+}
+
+.hero h1 {
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+}
+
+.hero-description {
+    max-width: 590px;
+    line-height: 1.8;
+}
+
+.intro {
+    padding-top: 55px;
+    padding-bottom: 65px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.intro h2 {
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+}
+
+.intro p {
+    max-width: 650px;
+}
+
+/* Work section */
+
+.work {
+    padding-top: 75px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.project {
+    margin-bottom: 75px;
+}
+
+.project-info {
+    padding-top: 22px;
+}
+
+.project-info h2 {
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+}
+
+.project-info p:not(.project-number) {
+    max-width: 680px;
+    line-height: 1.8;
+}
+
+/* Featured Aylo project */
+
+
+/* --------------------------------
+   Portfolio layout
+-------------------------------- */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+    padding: 65px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.intro h2 {
+    color: var(--accent-dark);
+    font-size: 2.6rem;
+    max-width: 550px;
+    margin-top: 0;
+}
+
+.intro p:not(.section-label) {
+    max-width: 650px;
+    color: var(--muted);
+}
+
+.work {
+    padding: 90px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+}
+
+.project {
+    margin-bottom: 75px;
+}
+
+.project-info {
+    padding-top: 22px;
+}
+
+.project-info h2 {
+    color: var(--accent-dark);
+    font-size: 2.6rem;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.project-info p:not(.project-number) {
+    color: var(--muted);
+    max-width: 680px;
+    line-height: 1.8;
+}
+
+.project-info a {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.project-info a:hover,
+.text-link:hover {
+    color: var(--green-dark);
+}
+
+/* --------------------------------
+   Featured Aylo project
+-------------------------------- */
+
+.aylo-featured {
+    display: block;
+    width: 100%;
+    max-width: none;
+    padding: 24px;
+    margin-bottom: 90px;
+    background: #F0ECF5;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* Dashboard is the hero image */
+
+.aylo-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
+    gap: 18px;
+    width: 100%;
+    height: 490px;
+    min-height: 0;
+    padding: 22px;
+    align-items: stretch;
+    background: linear-gradient(135deg, #E8E3F0, #F7F5F9);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.aylo-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    object-fit: contain;
+    object-position: center;
+    background: #FFFFFF;
+    border-radius: 5px;
+    box-shadow: 0 6px 20px rgba(41, 35, 50, 0.12);
+}
+
+.aylo-featured .project-info {
+    padding: 26px 4px 8px;
+}
+
+.aylo-featured .project-info h2 {
+    font-size: 2.8rem;
+    margin: 10px 0;
+}
+
+/* --------------------------------
+   Other project galleries
+-------------------------------- */
+
+.practici-gallery,
+.transit-preview,
+.wellness-gallery {
+    border-radius: 6px;
+}
+
+.practici-gallery img,
+.transit-preview img,
+.wellness-gallery img {
+    background: #FFFFFF;
+}
+
+/* --------------------------------
+   General project layouts
+-------------------------------- */
+
+.featured {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.project-image {
+    min-height: 320px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin-top: 90px;
+}
+
+.project-grid .project-image {
+    min-height: 260px;
+}
+
+/* --------------------------------
+   Footer
+-------------------------------- */
+
+footer {
+    margin-top: 30px;
+    padding: 35px 0;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+/* --------------------------------
+   Mobile
+-------------------------------- */
+
+@media (max-width: 700px) {
+    main {
+        padding: 0 18px;
+    }
+
+    .navigation {
+        padding: 22px;
+    }
+
+    nav {
+        gap: 14px;
+        font-size: 0.75rem;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .intro,
+    .featured,
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro {
+        padding: 38px 0 42px;
+    }
+
+    .intro h2 {
+        font-size: 2rem;
+    }
+
+    .work {
+        padding: 50px 0;
+    }
+
+    .project {
+        margin-bottom: 55px;
+    }
+
+    .section-heading,
+    footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aylo-featured {
+        padding: 12px;
+        margin-bottom: 65px;
+    }
+
+    .aylo-gallery {
+        height: 300px;
+        padding: 10px;
+        gap: 8px;
+        grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
+    }
+
+    .aylo-featured .project-info {
+        padding: 20px 3px 5px;
+    }
+
+    .aylo-featured .project-info h2 {
+        font-size: 2rem;
+    }
+
+    .transit-preview,
+    .wellness-gallery {
+        height: 260px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .transit-preview img,
+    .wellness-gallery img {
+        max-height: 230px;
+    }
+
+    .practici-gallery {
+        height: 280px;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .practici-gallery img {
+        max-height: 250px;
+    }
+}
+
+/* Aylo visual showcase */
+
+.aylo-featured {
+    display: block;
+    width: 100%;
+    max-width: none;
+    padding: 24px;
+    background: #F0ECF5;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.aylo-showcase {
+    position: relative;
+    width: 100%;
+    min-height: 560px;
+    padding: 30px 30px 100px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background: linear-gradient(145deg, #E8E3F0, #F7F5F9);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.aylo-dashboard {
+    display: block;
+    width: 88%;
+    height: 440px;
+    object-fit: contain;
+    object-position: center top;
+    background: white;
+    border-radius: 7px;
+    box-shadow: 0 18px 45px rgba(41, 35, 50, 0.16);
+}
+
+.aylo-home-frame {
+    position: absolute;
+    right: 5%;
+    bottom: 25px;
+    width: 23%;
+    height: 300px;
+    padding: 8px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(41, 35, 50, 0.2);
+    z-index: 2;
+}
+
+.aylo-home {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.aylo-showcase-label {
+    position: absolute;
+    left: 25px;
+    bottom: 25px;
+    color: var(--muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.aylo-featured .project-info {
+    padding: 30px 5px 10px;
+}
+
+.aylo-featured .project-info h2 {
+    font-size: 3rem;
+}
+
+@media (max-width: 700px) {
+    .aylo-featured {
+        padding: 12px;
+    }
+
+    .aylo-showcase {
+        min-height: 350px;
+        padding: 18px 12px 75px;
+    }
+
+    .aylo-dashboard {
+        width: 100%;
+        height: 250px;
+    }
+
+    .aylo-home-frame {
+        right: 5%;
+        bottom: 15px;
+        width: 30%;
+        height: 150px;
+        padding: 5px;
+    }
+
+    .aylo-showcase-label {
+        left: 14px;
+        bottom: 18px;
+        font-size: 0.58rem;
+    }
+
+    .aylo-featured .project-info {
+        padding: 22px 3px 5px;
+    }
+
+    .aylo-featured .project-info h2 {
+        font-size: 2.2rem;
+    }
+}
